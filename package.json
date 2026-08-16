@@ -1,0 +1,16 @@
+{
+  "name": "dcard-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Generate a Markdown dataset card from JSONL statistics and label counts.",
+  "author": "Paige Bishop",
+  "license": "MIT",
+  "bin": {
+    "dcard": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
